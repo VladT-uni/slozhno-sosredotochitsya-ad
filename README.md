@@ -1,1 +1,1 @@
-https://github.com/VladT-uni/slozhno-sosredotochitsya-a
+https://github.com/VladT-uni/slozhno-sosredotochitsya-ad
